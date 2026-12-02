@@ -8,8 +8,6 @@ domain: compgeolab.org
 repository: compgeolab/website
 repository_branch: main
 author: Leonardo Uieda
-mastodon: leouieda
-mastodon_server: bertha.social
 github: compgeolab
 linkedin: uieda
 researchgate: Leonardo_Uieda

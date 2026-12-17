@@ -109,14 +109,6 @@ current:
     github: paulocrystal
     project: Modeling elastic waves in Python for geophysics education
 
-  - name: Sofia Vieira dos Santos
-    roles:
-      - title: Undergraduate student
-        date: 2026 - present
-    affiliation: Universidade de São Paulo, Brazil
-    github: black-water-lilies
-    project: Gradient-boosting to speed-up spherical harmonic synthesis
-
   - name: Victoria Malta Pereira de Lima
     roles:
       - title: MSc student
@@ -131,6 +123,14 @@ current:
 
 # List of past lab members
 alumni:
+
+  - name: Sofia Vieira dos Santos
+    roles:
+      - title: Undergraduate student
+        date: 2026 - 2026
+    affiliation: Universidade de São Paulo, Brazil
+    github: black-water-lilies
+    project: Gradient-boosting to speed-up spherical harmonic synthesis
 
   - name: Yago Moreira Castro
     roles:
